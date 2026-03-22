@@ -1,0 +1,29 @@
+{
+  "description": "Unity DOTS quality hooks: auto-recompile prompt after C# edits, Burst compatibility warnings on git commit",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/post-edit-recompile.sh\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/pre-commit-burst-check.sh\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

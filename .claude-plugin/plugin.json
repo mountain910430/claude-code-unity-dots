@@ -1,0 +1,8 @@
+{
+  "name": "unity-dots-toolkit",
+  "description": "Claude Code plugin for Unity DOTS projects: Burst compatibility checking, ECS architecture guards, DOTS coding conventions, and auto-recompile hooks.",
+  "version": "1.0.0",
+  "author": {
+    "name": "EVO Project"
+  }
+}
